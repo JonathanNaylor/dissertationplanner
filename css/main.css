@@ -1,0 +1,134 @@
+/**
+ * SPDX-FileCopyrightText: 2026 Nestors Global Ltd (The Academic Papers UK)
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
+#app-content {
+	width: 100%;
+	overflow-y: auto;
+	background-color: var(--color-main-background);
+}
+
+#dissertationplanner {
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 24px 16px 48px;
+}
+
+#dissertationplanner h2 {
+	margin: 0 0 8px;
+}
+
+.dp-intro {
+	max-width: 65ch;
+}
+
+.dp-dates,
+.dp-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: end;
+	gap: 12px;
+	margin: 16px 0;
+}
+
+.dp-dates label {
+	display: grid;
+	gap: 4px;
+	font-weight: bold;
+}
+
+.dp-dates input[type='date'] {
+	width: 170px;
+}
+
+.dp-muted,
+.dp-when {
+	color: var(--color-text-maxcontrast);
+}
+
+#dp-stages {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+#dp-stages li {
+	display: grid;
+	grid-template-columns: 24px minmax(0, 1fr) 80px auto;
+	align-items: center;
+	gap: 4px 10px;
+	padding: 10px 0;
+	border-top: 1px solid var(--color-border);
+}
+
+#dp-stages input[type='text'],
+#dp-stages input[type='number'] {
+	width: 100%;
+	margin: 0;
+}
+
+#dp-stages .dp-check {
+	width: 18px;
+	height: 18px;
+	min-height: 0;
+	margin: 0;
+	cursor: pointer;
+}
+
+.dp-when {
+	grid-column: 2 / -1;
+	padding-inline-start: 12px;
+}
+
+.dp-done input[type='text'] {
+	color: var(--color-text-maxcontrast);
+	text-decoration: line-through;
+}
+
+.dp-tools {
+	display: flex;
+	gap: 4px;
+}
+
+.dp-tools button {
+	min-width: 34px;
+	margin: 0;
+	padding: 0;
+}
+
+.dp-now {
+	color: var(--color-main-text);
+}
+
+.dp-late,
+.dp-error {
+	color: var(--color-error-text, var(--color-error));
+}
+
+#dp-status {
+	min-height: 1.5em;
+}
+
+#dp-dialog {
+	max-width: 420px;
+	margin: auto;
+	padding: 20px;
+	border: none;
+	border-radius: var(--border-radius-large);
+	background-color: var(--color-main-background);
+	color: var(--color-main-text);
+}
+
+#dp-dialog::backdrop {
+	background-color: rgb(0 0 0 / 50%);
+}
+
+@media (width <= 600px) {
+	#dp-stages li {
+		grid-template-columns: 24px minmax(0, 1fr) 70px;
+	}
+
+	.dp-tools {
+		grid-column: 2 / -1;
+	}
+}
