@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	  xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+	<id>dissertationplanner</id>
+	<name>Dissertation Planner</name>
+	<summary>Turn a submission date into a stage-by-stage dissertation timetable</summary>
+	<description><![CDATA[Enter a start date and a submission date, and Dissertation Planner shares the time between the stages of a dissertation or thesis.
+
+- Start from eight common stages, then rename, reorder, add or remove them
+- Give any stage more or less time and the dates update
+- Tick stages off and see which one is due now
+- Download the timetable as a calendar file and import it into Nextcloud Calendar or another calendar app
+
+Each person has a private plan stored on your own server. The app sends no data anywhere else.
+
+The suggested shares are a starting point. Check your department's own deadlines, such as ethics approval, and adjust the plan to fit.]]></description>
+	<version>1.0.0</version>
+	<licence>AGPL-3.0-or-later</licence>
+	<author mail="jonathnaylor@gmail.com" homepage="https://www.theacademicpapers.co.uk/">Jonathan Naylor, The Academic Papers UK</author>
+	<namespace>DissertationPlanner</namespace>
+	<category>organization</category>
+	<website>https://www.theacademicpapers.co.uk/</website>
+	<bugs>https://github.com/JonathanNaylor/dissertationplanner/issues</bugs>
+	<repository type="git">https://github.com/JonathanNaylor/dissertationplanner.git</repository>
+	<screenshot>https://raw.githubusercontent.com/JonathanNaylor/dissertationplanner/main/img/screenshot.png</screenshot>
+	<dependencies>
+		<nextcloud min-version="33" max-version="35"/>
+	</dependencies>
+	<navigations>
+		<navigation>
+			<name>Dissertation</name>
+			<route>dissertationplanner.page.index</route>
+		</navigation>
+	</navigations>
+</info>
